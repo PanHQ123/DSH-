@@ -69,4 +69,4 @@ node install.js --uninstall      # 卸载：移除 index.html 标签 + 删除主
 
 ## 截图
 
-（放一张你的效果截图在这里，让别人一眼看懂）
+![alt text](image.png)
